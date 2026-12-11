@@ -31,16 +31,16 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SuperAwesome",
-            url: "https://aa-sdk.s3.eu-west-1.amazonaws.com/ios_repo/SuperAwesome/10.2.5/SuperAwesome.xcframework.zip",
-            checksum: "ce2dd60c3112ebc255f433315d9abebe0bb367f49e36045ff3b4b85cb1e68799"
+            url: "https://aa-sdk.s3.eu-west-1.amazonaws.com/ios_repo/SuperAwesome/10.2.6/SuperAwesome.xcframework.zip",
+            checksum: "4beda09c07704a8d6002ca4474fa68150c05de5ff42568314bb9d8c3f7ccde8e"
         ),
         // Note: SuperAwesomeAdMob depends on SuperAwesome and GoogleMobileAds at runtime.
         // SPM binary targets cannot declare dependencies, so consumers must add both
         // SuperAwesome and swift-package-manager-google-mobile-ads to their project.
         .binaryTarget(
             name: "SuperAwesomeAdMob",
-            url: "https://aa-sdk.s3.eu-west-1.amazonaws.com/ios_repo/SuperAwesomeAdMob/10.2.5/SuperAwesomeAdMob.xcframework.zip",
-            checksum: "f4825949277b1aab71fb679d900fe74a2f1bd4c1c12a10482aef1df8f24068ca"
+            url: "https://aa-sdk.s3.eu-west-1.amazonaws.com/ios_repo/SuperAwesomeAdMob/10.2.6/SuperAwesomeAdMob.xcframework.zip",
+            checksum: "af86944e6e54d129cdc4cb4f85430e410d60dfd487b97845405af1b356c7c458"
         ),
     ]
 )
